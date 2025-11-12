@@ -1,0 +1,1 @@
+rootProject.name = "Active2FADialogs"
