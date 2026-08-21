@@ -8,5 +8,6 @@
       "package-name": "Active2FADialogs",
       "changelog-path": "CHANGELOG.md"
     }
-  }
+  },
+  "bootstrap-sha": "266ae28091f8cec16a92d391c922d8dcc8332a4e"
 }
